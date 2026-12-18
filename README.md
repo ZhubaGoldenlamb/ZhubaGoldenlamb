@@ -1,8 +1,9 @@
 Hi there 👋  
-My name is Zhuba. I build GIS and remote sensing workflows that transform spatial data into reliable analysis and decision-support tools.
+My name is Zhuba. I build GIS and remote sensing workflows that turn spatial data into reliable analysis, interactive applications, and useful information for project partners.
 
-My work bridges **environmental systems, spatial modeling, and application development**. I have professional experience with the National Park Service, Los Angeles County, and NASA Jet Propulsion Laboratory (JPL), and I’m completing a Master’s in GIS focused on Python-based geospatial processing, spatial databases, and scalable data workflows.
+I earned my **Master of Science in Geographic Information Systems from California State University, Long Beach in 2026**, developing skills in Python-based processing, spatial databases, and workflow development.
 
+My background combines environmental fieldwork and nursery management at Joshua Tree National Park with research supporting LA County partners.
 ---
 
 # 🌿 Environmental Systems & Field Operations
