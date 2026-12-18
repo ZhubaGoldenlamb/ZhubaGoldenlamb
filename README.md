@@ -44,10 +44,6 @@ My contributions included Python-assisted workflows, georeferencing,
 training five undergraduate students, data quality control, and final maps.
 
 <a href="https://github.com/ZhubaGoldenlamb/Linguistic-Mapping-Workflows">
-  <img src="https://raw.githubusercontent.com/ZhubaGoldenlamb/Linguistic-Mapping-Workflows/main/linguistic-map-01.png" width="450" alt="Final map from the CSULB linguistic research project">
-</a>
-
-<a href="https://github.com/ZhubaGoldenlamb/Linguistic-Mapping-Workflows">
   <img src="https://img.shields.io/badge/View%20Linguistic%20Mapping%20Project-2878A5?style=for-the-badge&logo=github&logoColor=white" alt="View linguistic project maps and workflows">
 </a>
 
