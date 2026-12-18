@@ -3,8 +3,6 @@ My name is Zhuba. I build GIS and remote sensing workflows that turn spatial dat
 
 I earned my **Master of Science in Geographic Information Systems from California State University, Long Beach in 2026**, developing skills in Python-based processing, spatial databases, and workflow development.
 
-Here you’ll find GIS analyses, interactive applications, and data workflows, alongside field projects in environmental monitoring, nursery operations, and site mapping.
-
 ---
 
 # 🌿 Environmental Systems & Field Operations
