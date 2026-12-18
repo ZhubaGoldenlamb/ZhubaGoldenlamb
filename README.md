@@ -2,9 +2,9 @@ Hi there 👋
 
 My name is Zhuba. I combine geospatial technology, programming, and hands-on field experience to support environmental and infrastructure projects.
 
-I earned my Master of Science in Geographic Information Systems from California State University, Long Beach in 2026, developing skills in Python-based processing, spatial databases, and workflow development.
+I earned my Master of Science in Geographic Information Systems from California State University, Long Beach in 2026.
 
-Here you’ll find GIS analyses, interactive applications, and data workflows, alongside field projects in environmental monitoring, nursery operations, and site mapping.
+This portfolio features spatial analyses, interactive applications, and automation, alongside practical work in field monitoring, nursery management, and site mapping.
 
 ---
 
