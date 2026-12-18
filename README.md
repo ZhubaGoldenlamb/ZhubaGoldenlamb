@@ -8,7 +8,7 @@ This portfolio features **spatial analyses, interactive applications, and automa
 
 ---
 
-## ⭐ Featured Projects
+## ⭐ Featured GIS & Data Projects
 
 ### 🌳 GSOB Forest Health — Remote Sensing & Field Data
 
@@ -34,8 +34,6 @@ The analysis examines potential GSOB-associated canopy stress; it does not confi
   <img src="https://img.shields.io/badge/Explore%20GSOB%20StoryMap-3A7D44?style=for-the-badge&logo=arcgis&logoColor=white" alt="Explore the GSOB research StoryMap">
 </a>
 
----
-
 ### 🗣️ Linguistic Mapping — Python, Data Management & Quality Control
 
 As a **Graduate Assistant at CSULB**, I supported linguistic research by turning hand-drawn geographic responses into structured spatial data.
@@ -54,8 +52,6 @@ The project involved **428 respondent maps and 1,134 polygon features**, requiri
 
 **Focus:** Repeatable procedures, clear documentation, and reliable data that others can understand and use.
 
----
-
 ### 🗺️ Interactive Applications — Dashboards & Web GIS
 
 A collection of applications demonstrating how structured data can become accessible, interactive information.
@@ -71,41 +67,7 @@ A collection of applications demonstrating how structured data can become access
 
 ---
 
-## 📂 Additional Projects
-
-Explore supporting work in remote sensing, environmental research, field operations, and hands-on project coordination.
-
-<details>
-<summary><strong>🔥 Joshua Tree Wildfire Analysis — Satellite Time Series & StoryMap</strong></summary>
-
-### Vegetation Conditions and Wildfire History
-
-Analyzed **five years of Sentinel-2 imagery (2019–2023)** to examine vegetation conditions before and after a wildfire in Joshua Tree National Park.
-
-<a href="https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park">
-  <img src="https://raw.githubusercontent.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park/main/images/cover_workflow.png" width="250" alt="Joshua Tree wildfire analysis workflow">
-</a>
-
-- Calculated **NDVI** and summarized vegetation trends within the burn perimeter.
-- Documented a **47% decline in NDVI between 2019 and 2022**.
-- Compared vegetation trends with **NOAA precipitation records**.
-- Developed a public-facing **ArcGIS StoryMap** integrating fire-history polygons, vegetation communities, and time-enabled mapping.
-- Presented findings at **CalGIS 2026**.
-
-Completed as academic work at **Santa Monica College**, drawing on my environmental field experience at Joshua Tree.
-
-<a href="https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park">
-  <img src="https://img.shields.io/badge/View%20Fire%20Analysis-ec6f47?style=for-the-badge&logo=github&logoColor=white" alt="View the Joshua Tree fire analysis repository">
-</a>
-
-[Explore the wildfire StoryMap repository](https://github.com/ZhubaGoldenlamb/Joshua-Tree-Fire-History-StoryMap)
-
-</details>
-
-<details>
-<summary><strong>🌱 Joshua Tree National Park — Nursery Operations & Botanical Field Systems</strong></summary>
-
-### Nursery Management, Infrastructure, and Monitoring
+## 🌱 Joshua Tree National Park — Field Operations & Nursery Management
 
 My work at Joshua Tree National Park combined native-plant propagation, crew coordination, field monitoring, and data quality control across several roles.
 
@@ -129,12 +91,72 @@ My work at Joshua Tree National Park combined native-plant propagation, crew coo
   <img src="https://img.shields.io/badge/View%20Nursery%20Operations%20Repo-3A7D44?style=for-the-badge&logo=github&logoColor=white" alt="View the Joshua Tree nursery operations repository">
 </a>
 
-</details>
+---
 
-<details>
-<summary><strong>🛠️ Southern California Vipassana Center — Utility Mapping & Landscape Installation</strong></summary>
+## 📄 Environmental Research & Spatial Analysis
 
-### From Site Mapping to Installation
+These projects apply **GIS and remote sensing to real-world environmental systems**, combining field data collection with spatial analysis and ecological interpretation.
+
+### 🔥 Joshua Tree Wildfire Analysis — Satellite Time Series & StoryMap
+
+Analyzed **five years of Sentinel-2 imagery (2019–2023)** to examine vegetation conditions before and after a wildfire in Joshua Tree National Park.
+
+<a href="https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park">
+  <img src="https://raw.githubusercontent.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park/main/images/cover_workflow.png" width="250" alt="Joshua Tree wildfire analysis workflow">
+</a>
+
+- Calculated **NDVI** and summarized vegetation trends within the burn perimeter.
+- Documented a **47% decline in NDVI between 2019 and 2022**.
+- Compared vegetation trends with **NOAA precipitation records**.
+- Developed a public-facing **ArcGIS StoryMap** integrating fire-history polygons, vegetation communities, and time-enabled mapping.
+- Presented findings at **CalGIS 2026**.
+
+Completed as academic work at **Santa Monica College**, drawing on my environmental field experience at Joshua Tree.
+
+<a href="https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park">
+  <img src="https://img.shields.io/badge/View%20Fire%20Analysis-ec6f47?style=for-the-badge&logo=github&logoColor=white" alt="View the Joshua Tree fire analysis repository">
+</a>
+
+[Explore the wildfire StoryMap repository](https://github.com/ZhubaGoldenlamb/Joshua-Tree-Fire-History-StoryMap)
+
+### 🌿 Butte Creek Restoration — Invasive Species Monitoring
+
+<a href="https://github.com/ZhubaGoldenlamb/environmental-research#butte-creek">
+  <img src="https://raw.githubusercontent.com/ZhubaGoldenlamb/environmental-research/main/ulmus_distribution_map.jpg" width="300" alt="Map of Siberian elm distribution at Butte Creek">
+</a>
+
+A GIS-supported ecological study examining **Siberian elm (*Ulmus pumila*)** and changes following 20 years of restoration.
+
+- Collected field data using a **handheld Trimble GPS unit**.
+- Built a database in **QGIS**.
+- Compared field observations with archival records.
+- Documented a decline in invasive-tree dominance from **78% to 38%**—a **40-percentage-point decrease**, or approximately **51% relative reduction**.
+- Presented the findings at **Prescott College’s Baccalaureate Ceremony**, selected as one of five student presenters.
+
+<a href="https://github.com/ZhubaGoldenlamb/environmental-research#butte-creek">
+  <img src="https://img.shields.io/badge/View%20Butte%20Creek%20Study-2E8B57?style=for-the-badge&logo=github&logoColor=white" alt="View the Butte Creek restoration study">
+</a>
+
+### 🌊 Estero Sargento — Coastal Vegetation Mapping
+
+<a href="https://github.com/ZhubaGoldenlamb/environmental-research#estero-sargento">
+  <img src="https://raw.githubusercontent.com/ZhubaGoldenlamb/environmental-research/main/estero_vegetation_map.png" width="300" alt="Vegetation classification map of Estero Sargento">
+</a>
+
+Mapped coastal vegetation communities in the **Gulf of California, Mexico**, combining satellite analysis with GPS-referenced field observations.
+
+- Completed during a field-station program at **Kino Bay Research Center**.
+- Classified **seven vegetation communities** using **Landsat imagery, TSAVI, and ArcGIS**.
+- Validated the classification using **21 stratified-random field plots**.
+- Produced a vegetation map, botanical inventory, and technical report supporting **Seri community habitat monitoring**.
+
+<a href="https://github.com/ZhubaGoldenlamb/environmental-research#estero-sargento">
+  <img src="https://img.shields.io/badge/View%20Coastal%20Mapping%20Study-2878A5?style=for-the-badge&logo=github&logoColor=white" alt="View the Estero Sargento coastal mapping study">
+</a>
+
+---
+
+## 🛠️ Southern California Vipassana Center — Site Mapping & Landscape Installation
 
 Contributed as a **volunteer** to a **$750,000 parking-lot development**, connecting GPS mapping and landscape planning with hands-on installation.
 
@@ -145,53 +167,6 @@ Contributed as a **volunteer** to a **$750,000 parking-lot development**, connec
 - Supervised planting events and coordinated field activities.
 
 This project strengthened my understanding of how site information, purchasing, crew coordination, and installation decisions fit together.
-
-</details>
-
-<details>
-<summary><strong>🌿 Butte Creek Restoration — GPS Mapping & Long-Term Monitoring</strong></summary>
-
-### Evaluating Riparian Restoration Outcomes
-
-A GIS-supported ecological study examining **Siberian elm (*Ulmus pumila*)** and changes following 20 years of restoration.
-
-<a href="https://github.com/ZhubaGoldenlamb/environmental-research">
-  <img src="https://raw.githubusercontent.com/ZhubaGoldenlamb/environmental-research/main/ulmus_distribution_map.jpg" width="300" alt="Map of Siberian elm distribution at Butte Creek">
-</a>
-
-- Collected field data using a **handheld Trimble GPS unit**.
-- Built a database in **QGIS**.
-- Compared field observations with archival records.
-- Documented a decline in invasive-tree dominance from **78% to 38%**—a **40-percentage-point decrease**, or approximately **51% relative reduction**.
-- Presented the findings at **Prescott College’s Baccalaureate Ceremony**, selected as one of five student presenters.
-
-<a href="https://github.com/ZhubaGoldenlamb/environmental-research">
-  <img src="https://img.shields.io/badge/View%20Environmental%20Research-2E8B57?style=for-the-badge&logo=github&logoColor=white" alt="View the environmental research repository">
-</a>
-
-</details>
-
-<details>
-<summary><strong>🌊 Estero Sargento — Coastal Vegetation Classification</strong></summary>
-
-### Remote Sensing and Field Validation
-
-Mapped coastal vegetation communities in the **Gulf of California, Mexico**, combining satellite analysis with GPS-referenced field observations.
-
-<a href="https://github.com/ZhubaGoldenlamb/environmental-research">
-  <img src="https://raw.githubusercontent.com/ZhubaGoldenlamb/environmental-research/main/estero_vegetation_map.png" width="300" alt="Vegetation classification map of Estero Sargento">
-</a>
-
-- Completed during a field-station program at **Kino Bay Research Center**.
-- Classified **seven vegetation communities** using **Landsat imagery, TSAVI, and ArcGIS**.
-- Validated the classification using **21 stratified-random field plots**.
-- Produced a vegetation map, botanical inventory, and technical report supporting **Seri community habitat monitoring**.
-
-<a href="https://github.com/ZhubaGoldenlamb/environmental-research">
-  <img src="https://img.shields.io/badge/View%20Environmental%20Research-2E8B57?style=for-the-badge&logo=github&logoColor=white" alt="View the environmental research repository">
-</a>
-
-</details>
 
 ---
 
