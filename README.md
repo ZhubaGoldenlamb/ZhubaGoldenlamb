@@ -36,21 +36,20 @@ The analysis examines potential GSOB-associated canopy stress; it does not confi
 
 ### 🗣️ Linguistic Mapping — Python, Data Management & Quality Control
 
-As a **Graduate Assistant at CSULB**, I supported linguistic research by turning hand-drawn geographic responses into structured spatial data.
+Turning hand-drawn responses into usable geographic data. As a
+**Graduate Assistant at CSULB**, I supported a linguistic research project
+involving **428 respondent maps and 1,134 polygon features**.
 
-The project involved **428 respondent maps and 1,134 polygon features**, requiring consistent georeferencing, digitizing, response classification, and documentation.
+My contributions included Python-assisted workflows, georeferencing,
+training five undergraduate students, data quality control, and final maps.
 
-**My contributions included:**
+<a href="https://github.com/ZhubaGoldenlamb/Linguistic-Mapping-Workflows">
+  <img src="https://raw.githubusercontent.com/ZhubaGoldenlamb/Linguistic-Mapping-Workflows/main/linguistic-map-01.png" width="450" alt="Final map from the CSULB linguistic research project">
+</a>
 
-- Georeferenced hundreds of hand-drawn maps and trained **five undergraduate students** in the process.
-- Used **Python and ArcPy** to support GIS data-entry workflows.
-- Digitized mapped responses and reviewed student-created features for accuracy and consistency.
-- Checked written responses against established classification procedures and corrected inconsistent coding.
-- Prepared **README files and procedural documentation** explaining workflows, data limitations, and appropriate uses.
-- Produced **five demographic maps** to communicate research findings.
-- Provided progress updates and coordinated deadlines and deliverables with faculty supervisors.
-
-**Focus:** Repeatable procedures, clear documentation, and reliable data that others can understand and use.
+<a href="https://github.com/ZhubaGoldenlamb/Linguistic-Mapping-Workflows">
+  <img src="https://img.shields.io/badge/View%20Linguistic%20Mapping%20Project-2878A5?style=for-the-badge&logo=github&logoColor=white" alt="View linguistic project maps and workflows">
+</a>
 
 ### 🗺️ Interactive Applications — Dashboards & Web GIS
 
