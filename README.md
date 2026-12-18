@@ -99,11 +99,12 @@ This work focuses on application architecture, user interaction, and structured 
 
 ---
 
-## 🎓 Certifications
+## 🎓 Education & Credentials
 
-- **Certificate of Achievement in Geospatial Technology** — Santa Monica College  
+- **Master of Science in Geographic Information Systems** — California State University, Long Beach, 2026
+- **Bachelor of Science in Environmental Studies** — Prescott College, 2019
+- **Certificate of Achievement in Geospatial Technology** — Santa Monica College, 2025
 - **FAA Part 107 Remote Pilot Certificate** (Unmanned Aircraft Systems)
-- **Master of Science in Geographic Information and Technology** (Graduation August 2026)
 
 ---
 
