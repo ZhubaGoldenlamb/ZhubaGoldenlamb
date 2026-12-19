@@ -4,147 +4,75 @@ My name is Zhuba. I combine **geospatial technology, programming, and hands-on f
 
 I earned my **Master of Science in Geographic Information Systems from California State University, Long Beach in 2026**.
 
-This portfolio features **spatial analyses, interactive applications, and automation**, alongside practical work in **field monitoring, nursery management, and site mapping**.
+This portfolio features spatial analysis, interactive applications, and automation, alongside practical experience in field monitoring, nursery management, and site mapping.
 
 ---
 
-### 🌳 GSOB Forest Health — Remote Sensing & Field Data
+# 🗺️ Featured GIS & Data Projects
 
-For my **CSULB master's project with LA County partners**, I combined
-lidar, multispectral imagery, and field observations to examine canopy
-stress associated with goldspotted oak borer activity.
+## GSOB — Forest Health & Remote Sensing
 
-My contributions included field-data collection tools, Python-based
-statistical evaluation, client communication, and a public-facing StoryMap.
+A year-long master’s research project supporting **LA County partners**, integrating lidar, multispectral imagery, and field observations to examine canopy stress associated with goldspotted oak borer activity.
 
-<a href="https://github.com/ZhubaGoldenlamb/GSOB-Forest-Health">
-  <img src="https://img.shields.io/badge/View%20GSOB%20Research-3A7D44?style=for-the-badge&logo=github&logoColor=white" alt="View GSOB research methods and project materials">
-</a>
+Includes a **public-facing StoryMap, Python statistical analysis, field validation, and documentation** of methods and limitations.
 
-### 🗣️ Linguistic Mapping — Python, Data Management & Quality Control
+[![View GSOB Repo](https://img.shields.io/badge/View%20GSOB%20Repo-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZhubaGoldenlamb/GSOB-Forest-Health)
 
-Turning hand-drawn responses into usable geographic data. As a
-**Graduate Assistant at CSULB**, I supported a linguistic research project
-involving **428 respondent maps and 1,134 polygon features**.
+## Linguistic Mapping — Digitization & Data Quality
 
-My contributions included Python-assisted workflows, georeferencing,
-training five undergraduate students, data quality control, and final maps.
+Converted **428 respondent maps into 1,134 polygon features** for a CSULB linguistic research project. Combined georeferencing, Python/ArcPy, student training, and quality control to create consistent spatial data and demographic maps.
 
-<a href="https://github.com/ZhubaGoldenlamb/Linguistic-Mapping-Workflows">
-  <img src="https://img.shields.io/badge/View%20Linguistic%20Mapping%20Project-2878A5?style=for-the-badge&logo=github&logoColor=white" alt="View linguistic project maps and workflows">
-</a>
+Includes final maps and documentation explaining the workflow and dataset limitations.
 
-### 🗺️ Interactive Applications — Dashboards & Web GIS
+[![View Linguistic Repo](https://img.shields.io/badge/View%20Linguistic%20Repo-336699?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZhubaGoldenlamb/Linguistic-Mapping-Workflows)
 
-A collection of applications demonstrating how structured data can become accessible, interactive information.
+## Geospatial Applications — Dashboards & Web GIS
 
-- **Power BI** dashboards
-- **ArcGIS Experience Builder** applications
-- **Survey123** data integration
-- Web mapping and cross-platform data checks
+Interactive projects using **Power BI, ArcGIS Experience Builder, and Survey123** to organize data, visualize results, and make information accessible to users.
 
-<a href="https://github.com/ZhubaGoldenlamb/Geospatial-Applications-Development">
-  <img src="https://img.shields.io/badge/View%20Applications%20Repo-6f42c1?style=for-the-badge&logo=github&logoColor=white" alt="View the Geospatial Applications Development repository">
-</a>
+[![View Applications Repo](https://img.shields.io/badge/View%20Applications%20Repo-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZhubaGoldenlamb/Geospatial-Applications-Development)
 
 ---
 
-## 🌱 Joshua Tree National Park — Field Operations & Nursery Management
+# 🌿 Joshua Tree — Nursery & Field Operations
 
-My work at Joshua Tree National Park combined native-plant propagation, crew coordination, field monitoring, and data quality control across several roles.
+Managed daily nursery operations, supervised volunteers and conservation crews, and supported propagation of **6,000 plants across more than 20 native species**. Installed irrigation and greenhouse cooling infrastructure and completed site improvements.
 
-**Nursery operations:**
+Earlier vegetation-monitoring work included field data collection and quality control of approximately **10,000 records**. These experiences ground my technical work in practical operations and reliable field documentation.
 
-- Led propagation of **6,000 plants representing more than 20 native species**.
-- Supported revegetation of fire-damaged habitat.
-- Installed greenhouse cooling infrastructure and irrigation systems.
-- Directed staff, volunteers, and conservation crews.
-- Completed sediment-control and structural-improvement projects.
-- Generated **$6,000 in plant-sale revenue**.
-
-**Vegetation monitoring and data quality:**
-
-- Helped establish **125 vegetation-monitoring plots**.
-- Used GPS-enabled tablets and **ArcGIS Survey123** to collect field observations.
-- Entered and quality-checked approximately **10,000 records** representing three years of monitoring.
-- Checked coordinates and species codes, located missing historical records, and revisited sites when necessary.
-
-<a href="https://github.com/ZhubaGoldenlamb/joshua-tree-nursery-operations-sop">
-  <img src="https://img.shields.io/badge/View%20Nursery%20Operations%20Repo-3A7D44?style=for-the-badge&logo=github&logoColor=white" alt="View the Joshua Tree nursery operations repository">
-</a>
+[![View Nursery Operations Repo](https://img.shields.io/badge/View%20Nursery%20Operations%20Repo-3A7D44?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZhubaGoldenlamb/joshua-tree-nursery-operations-sop)
 
 ---
 
-## 📄 Environmental Research & Spatial Analysis
+# 🔥 Environmental Research & Spatial Analysis
 
-These projects apply **GIS and remote sensing to real-world environmental systems**, combining field data collection with spatial analysis and ecological interpretation.
+## Joshua Tree — Wildfire Analysis
 
-### 🔥 Joshua Tree Wildfire Analysis — Satellite Time Series & StoryMap
+[![Joshua Tree wildfire analysis workflow](https://raw.githubusercontent.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park/main/images/cover_workflow.png)](https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park)
 
-Analyzed **five years of Sentinel-2 imagery (2019–2023)** to examine vegetation conditions before and after a wildfire in Joshua Tree National Park.
+Used **Sentinel-2 imagery and NDVI** to examine vegetation conditions and wildfire-related change in desert ecosystems. The repository includes the analytical workflow and a link to the companion fire-history StoryMap.
 
-<a href="https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park">
-  <img src="https://raw.githubusercontent.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park/main/images/cover_workflow.png" width="250" alt="Joshua Tree wildfire analysis workflow">
-</a>
+[![View Fire Risk Repo](https://img.shields.io/badge/View%20Fire%20Risk%20Repo-ec6f47?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park)
 
-- Calculated **NDVI** and summarized vegetation trends within the burn perimeter.
-- Documented a **47% decline in NDVI between 2019 and 2022**.
-- Compared vegetation trends with **NOAA precipitation records**.
-- Developed a public-facing **ArcGIS StoryMap** integrating fire-history polygons, vegetation communities, and time-enabled mapping.
-- Presented findings at **CalGIS 2026**.
+## Butte Creek & Estero Sargento
 
-Completed as academic work at **Santa Monica College**, drawing on my environmental field experience at Joshua Tree.
+**Butte Creek Restoration:** Used Trimble GPS and QGIS to map Siberian elm distribution and evaluate riparian restoration outcomes. Selected as **one of five students** to present at Prescott College’s Baccalaureate Ceremony.
 
-<a href="https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park">
-  <img src="https://img.shields.io/badge/View%20Fire%20Analysis-ec6f47?style=for-the-badge&logo=github&logoColor=white" alt="View the Joshua Tree fire analysis repository">
-</a>
+**Estero Sargento:** Combined Landsat imagery, ArcGIS, and **21 GPS-referenced field plots** to classify seven coastal vegetation communities in the Gulf of California, supporting habitat monitoring in a Seri community context.
 
-[Explore the wildfire StoryMap repository](https://github.com/ZhubaGoldenlamb/Joshua-Tree-Fire-History-StoryMap)
+Both projects, including maps and supporting materials, are documented in the Environmental Research repository.
 
-### 🌿 Butte Creek Restoration — Invasive Species Monitoring
-
-<a href="https://github.com/ZhubaGoldenlamb/environmental-research#butte-creek">
-  <img src="https://raw.githubusercontent.com/ZhubaGoldenlamb/environmental-research/main/ulmus_distribution_map.jpg" width="300" alt="Map of Siberian elm distribution at Butte Creek">
-</a>
-
-A GIS-supported ecological study examining **Siberian elm (*Ulmus pumila*)** and changes following 20 years of restoration.
-
-- Collected field data using a **handheld Trimble GPS unit**.
-- Built a database in **QGIS**.
-- Compared field observations with archival records.
-- Documented a decline in invasive-tree dominance from **78% to 38%**—a **40-percentage-point decrease**, or approximately **51% relative reduction**.
-- Presented the findings at **Prescott College’s Baccalaureate Ceremony**, selected as one of five student presenters.
-
-<a href="https://github.com/ZhubaGoldenlamb/environmental-research#butte-creek">
-  <img src="https://img.shields.io/badge/View%20Butte%20Creek%20Study-2E8B57?style=for-the-badge&logo=github&logoColor=white" alt="View the Butte Creek restoration study">
-</a>
-
-### 🌊 Estero Sargento — Coastal Vegetation Mapping
-
-<a href="https://github.com/ZhubaGoldenlamb/environmental-research#estero-sargento">
-  <img src="https://raw.githubusercontent.com/ZhubaGoldenlamb/environmental-research/main/estero_vegetation_map.png" width="300" alt="Vegetation classification map of Estero Sargento">
-</a>
-
-Mapped coastal vegetation communities in the **Gulf of California, Mexico**, combining satellite analysis with GPS-referenced field observations.
-
-- Completed during a field-station program at **Kino Bay Research Center**.
-- Classified **seven vegetation communities** using **Landsat imagery, TSAVI, and ArcGIS**.
-- Validated the classification using **21 stratified-random field plots**.
-- Produced a vegetation map, botanical inventory, and technical report supporting **Seri community habitat monitoring**.
-
-<a href="https://github.com/ZhubaGoldenlamb/environmental-research#estero-sargento">
-  <img src="https://img.shields.io/badge/View%20Coastal%20Mapping%20Study-2878A5?style=for-the-badge&logo=github&logoColor=white" alt="View the Estero Sargento coastal mapping study">
-</a>
+[![View Environmental Research Repo](https://img.shields.io/badge/View%20Environmental%20Research%20Repo-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZhubaGoldenlamb/environmental-research)
 
 ---
 
-## 🛠️ Southern California Vipassana Center — Site Mapping & Installation
+# 🛠️ Southern California Vipassana Center — Mapping & Landscaping
 
 Connected **GPS utility mapping and landscape planning with hands-on installation** while volunteering on a parking-lot development project.
 
-Mapped utilities using **Juniper Systems GPS and Uinta**, planned landscaping, purchased **$7,000 in plants**, and installed **800 feet of irrigation lines**. Also coordinated volunteers and operated a tractor to support site preparation.
+Used **Juniper Systems GPS and Uinta**, selected and purchased **$7,000 in plants**, installed **800 feet of irrigation lines**, coordinated volunteers, and operated a tractor to support site preparation. The repository includes field photos and project details.
 
-[View project details and field photos →](https://github.com/ZhubaGoldenlamb/SCVC-Site-Mapping-Landscaping)
+[![View Landscaping Repo](https://img.shields.io/badge/View%20Landscaping%20Repo-B56B2D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZhubaGoldenlamb/SCVC-Site-Mapping-Landscaping)
 
 ---
 
@@ -153,10 +81,10 @@ Mapped utilities using **Juniper Systems GPS and Uinta**, planned landscaping, p
 - **Master of Science in Geographic Information Systems** — California State University, Long Beach, 2026
 - **Bachelor of Science in Environmental Studies** — Prescott College, 2019
 - **Certificate of Achievement in Geospatial Technology** — Santa Monica College, 2025
-- **FAA Part 107 Remote Pilot Certificate** (Unmanned Aircraft Systems)
+- **FAA Part 107 Remote Pilot Certificate** — Unmanned Aircraft Systems
 
 ---
 
-## Connect with Me
+### Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zhubagoldenlamb/)
