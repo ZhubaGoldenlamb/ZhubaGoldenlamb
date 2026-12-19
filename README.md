@@ -8,30 +8,17 @@ This portfolio features **spatial analyses, interactive applications, and automa
 
 ---
 
-## ⭐ Featured GIS & Data Projects
-
 ### 🌳 GSOB Forest Health — Remote Sensing & Field Data
 
-A year-long CSULB master’s research project with **LA County partners**, examining canopy stress associated with the invasive **goldspotted oak borer (GSOB)**.
+For my **CSULB master's project with LA County partners**, I combined
+lidar, multispectral imagery, and field observations to examine canopy
+stress associated with goldspotted oak borer activity.
 
-Combined lidar, multispectral aerial imagery, and field observations to assess forest conditions and communicate findings through maps, technical documentation, and an interactive StoryMap.
+My contributions included field-data collection tools, Python-based
+statistical evaluation, client communication, and a public-facing StoryMap.
 
-**My contributions included:**
-
-- Processed lidar and aerial imagery in **ArcGIS Pro** to analyze canopy height and vegetation health.
-- Configured an **ArcGIS Field Maps** application for GPS-referenced field observations.
-- Used **Python in Google Colab** to compare distances from confirmed beetle observations and random points to mapped canopy-stress areas.
-- Calculated summary statistics and applied a **Mann–Whitney U test** to evaluate differences between distance distributions.
-- Identified GPS uncertainty in supplied observations and adjusted the analysis to account for positional limitations.
-- Used **Kanban** to track tasks and deadlines, communicated progress to project partners, and incorporated their feedback.
-- Developed a **public-facing ArcGIS StoryMap** explaining the methods, findings, and limitations.
-
-**Presentations:** Shared the project and workflow with LA County partners, campus audiences, and GIS professionals at the **Esri User Conference** and **ASPRS Technical Symposium**.
-
-The analysis examines potential GSOB-associated canopy stress; it does not confirm infestation of individual trees.
-
-<a href="https://storymaps.arcgis.com/stories/f582b99879e34633a820c8c3b82c0b20">
-  <img src="https://img.shields.io/badge/Explore%20GSOB%20StoryMap-3A7D44?style=for-the-badge&logo=arcgis&logoColor=white" alt="Explore the GSOB research StoryMap">
+<a href="https://github.com/ZhubaGoldenlamb/GSOB-Forest-Health">
+  <img src="https://img.shields.io/badge/View%20GSOB%20Research-3A7D44?style=for-the-badge&logo=github&logoColor=white" alt="View GSOB research methods and project materials">
 </a>
 
 ### 🗣️ Linguistic Mapping — Python, Data Management & Quality Control
