@@ -138,17 +138,13 @@ Mapped coastal vegetation communities in the **Gulf of California, Mexico**, com
 
 ---
 
-## 🛠️ Southern California Vipassana Center — Site Mapping & Landscape Installation
+## 🛠️ Southern California Vipassana Center — Site Mapping & Installation
 
-Contributed as a **volunteer** to a **$750,000 parking-lot development**, connecting GPS mapping and landscape planning with hands-on installation.
+Connected **GPS utility mapping and landscape planning with hands-on installation** while volunteering on a parking-lot development project.
 
-- Mapped utilities using a **Juniper Systems GPS unit and mapping software**.
-- Designed the landscape plan.
-- Selected and purchased **$7,000 in plants**.
-- Installed **800 feet of irrigation lines** and pathway lighting.
-- Supervised planting events and coordinated field activities.
+Mapped utilities using **Juniper Systems GPS and Uinta**, planned landscaping, purchased **$7,000 in plants**, and installed **800 feet of irrigation lines**. Also coordinated volunteers and operated a tractor to support site preparation.
 
-This project strengthened my understanding of how site information, purchasing, crew coordination, and installation decisions fit together.
+[View project details and field photos →](https://github.com/ZhubaGoldenlamb/SCVC-Site-Mapping-Landscaping)
 
 ---
 
