@@ -48,13 +48,11 @@ Earlier vegetation-monitoring work included field data collection and quality co
 
 ## Joshua Tree — Wildfire Analysis
 
-<a href="https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park">
-  <img src="https://raw.githubusercontent.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park/main/images/cover_workflow.png" width="350" alt="Joshua Tree wildfire analysis workflow">
-</a>
-
-Used **Sentinel-2 imagery and NDVI** to examine vegetation conditions and wildfire-related change in desert ecosystems. The repository includes the analytical workflow and a link to the companion fire-history StoryMap.
+Used **Sentinel-2 imagery and NDVI** to examine vegetation conditions and wildfire-related change in desert ecosystems. Explore the analytical workflow in the repository or visit the companion StoryMap repository for the interactive fire-history presentation.
 
 [![View Fire Risk Repo](https://img.shields.io/badge/View%20Fire%20Risk%20Repo-ec6f47?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park)
+
+[Explore the Fire History StoryMap →](https://github.com/ZhubaGoldenlamb/Joshua-Tree-Fire-History-StoryMap)
 
 ## Butte Creek & Estero Sargento
 
