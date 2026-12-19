@@ -48,7 +48,9 @@ Earlier vegetation-monitoring work included field data collection and quality co
 
 ## Joshua Tree — Wildfire Analysis
 
-[![Joshua Tree wildfire analysis workflow](https://raw.githubusercontent.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park/main/images/cover_workflow.png)](https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park)
+<a href="https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park">
+  <img src="https://raw.githubusercontent.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park/main/images/cover_workflow.png" width="350" alt="Joshua Tree wildfire analysis workflow">
+</a>
 
 Used **Sentinel-2 imagery and NDVI** to examine vegetation conditions and wildfire-related change in desert ecosystems. The repository includes the analytical workflow and a link to the companion fire-history StoryMap.
 
